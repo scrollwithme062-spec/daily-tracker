@@ -1,2 +1,2 @@
-# daily-tracker
+index.html
 daily tracker
